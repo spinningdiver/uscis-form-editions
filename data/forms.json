@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T10:04:22-04:00",
+ "generated_at": "2026-12-08T01:29:15-04:00",
  "forms": [
   {
    "id": "I-485",
@@ -303,23 +303,26 @@
    "id": "G-28",
    "cn": "律师／授权代表出庭通知",
    "en": "Notice of Entry of Appearance as Attorney or Accredited Representative",
-   "cur": "09/17/18",
+   "cur": "09/14/26",
    "also": [
+    "09/17/18",
     "05/23/18"
    ],
-   "raw": "09/17/18. We will publish a new edition of this form soon. In the meantime, you may continue using the 09/17/18 and 05/23/18 editions despite the expiration date. You can find the edition date at the bottom of the page on the form and instructions.",
+   "raw": "09/14/26. Starting Jan. 7, 2027, we will accept only the 09/14/26 edition. Until then, you can also use the 09/17/18 and 05/23/18 editions. You can find the edition date at the bottom of the page on the form and instructions.",
    "alerts": [],
    "up": "",
    "note": "USCIS 表示新版**即将发布**。在此之前，09/17/18 与 05/23/18 两版仍可使用， 表格上印的过期日期可忽略。新版发布后本页会自动提醒。",
    "soon": false,
    "status": "ok",
    "error": "",
-   "changed": false,
-   "last_changed": "",
+   "changed": true,
+   "last_changed": "2026-12-08",
+   "prev_cur": "09/17/18",
    "tags": [
+    "upd",
     "multi"
    ],
-   "flag": "warn"
+   "flag": "alert"
   },
   {
    "id": "I-129F",
