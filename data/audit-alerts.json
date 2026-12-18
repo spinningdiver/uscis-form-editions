@@ -106,8 +106,12 @@
  {
   "id": "N-400",
   "url": "https://www.uscis.gov/n-400",
-  "kept": [],
-  "all": []
+  "kept": [
+   "ALERT: On Dec. 17, 2026, USCIS published a revised edition of Form N-400, Application for Naturalization (edition date: 01/30/26). Starting Jan. 19, 2027, we will accept only the 01/30/26 edition of Form N-400. USCIS will reject prior editions of the form electronically submitted or postmarked on or after Jan. 19, 2027."
+  ],
+  "all": [
+   "ALERT: On Dec. 17, 2026, USCIS published a revised edition of Form N-400, Application for Naturalization (edition date: 01/30/26). Starting Jan. 19, 2027, we will accept only the 01/30/26 edition of Form N-400. USCIS will reject prior editions of the form electronically submitted or postmarked on or after Jan. 19, 2027."
+  ]
  },
  {
   "id": "I-821D",
