@@ -1,5 +1,30 @@
 [
  {
+  "date": "2026-12-22",
+  "changes": [
+   {
+    "kind": "edition",
+    "id": "I-131",
+    "cn": "旅行证件／回美证／人道假释申请",
+    "from": "04/22/26",
+    "to": "04/22/26",
+    "also": [],
+    "url": "https://www.uscis.gov/i-131"
+   },
+   {
+    "kind": "edition",
+    "id": "I-912",
+    "cn": "申请费减免",
+    "from": "07/22/25",
+    "to": "12/03/26",
+    "also": [
+     "全部旧版"
+    ],
+    "url": "https://www.uscis.gov/i-912"
+   }
+  ]
+ },
+ {
   "date": "2026-12-18",
   "changes": [
    {
